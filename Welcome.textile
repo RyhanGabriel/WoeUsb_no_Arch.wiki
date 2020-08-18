@@ -1,4 +1,4 @@
-Bem-vido a Wiki WoeUsb_no_Arch!
+Bem-vindo a Wiki WoeUsb_no_Arch!
 
 Se você está também com problemas para instalar o WoeUsb no Arch,
 
